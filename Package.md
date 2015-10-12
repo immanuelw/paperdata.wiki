@@ -1,9 +1,9 @@
-paperdata
-
 Modules
 -------
 convert | time conversions
+
 memory | memory checking
+
 schema | schema table creation
 
 Subpackages
