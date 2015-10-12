@@ -5,5 +5,5 @@ mv alembic.dist to package root and rename to alembic.ini, then add user credent
 
 To deploy, first git clone paperdata.
 Install vagrant
-Inside paperdata/site/data, launch vagrant up (vagrant ssh on subsequent visits)
+Inside paperdata/paper/site/search/configs, launch vagrant up (vagrant ssh on subsequent visits)
 Website should launch on vagrant server.
